@@ -119,6 +119,8 @@ or the app for individuals and crews.
 - [Digital WBGT on goes.health](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Shipped guides (Markdown)
@@ -300,6 +302,8 @@ live heat-risk scores — plus
 - [Digital WBGT on goes.health](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Shipped guides (Markdown)
@@ -440,6 +444,8 @@ support documented safety programs.
 
 - [Get live Phoenix WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -608,6 +614,8 @@ safety programs.
 
 - [Get live Houston WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -784,6 +792,8 @@ safety programs.
 - [Get live Las Vegas WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Las Vegas landscaping crews
@@ -942,6 +952,8 @@ safety programs.
 
 - [Get live California WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -1103,6 +1115,8 @@ safety programs.
 - [Get live Dallas WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Dallas utility crews
@@ -1261,6 +1275,8 @@ safety programs.
 - [Get live Miami WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Miami delivery drivers
@@ -1415,6 +1431,8 @@ safety programs.
 - [Get live Tucson WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Tucson agriculture crews
@@ -1567,6 +1585,8 @@ safety programs.
 - [Get live Atlanta WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Atlanta film and event crews
@@ -1717,6 +1737,8 @@ safety programs.
 
 - [Get live San Antonio WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -1870,6 +1892,8 @@ safety programs.
 
 - [Get live Orlando WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -2025,6 +2049,8 @@ safety programs.
 - [Get live Tampa WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Tampa roofing crews
@@ -2177,6 +2203,8 @@ safety programs.
 
 - [Get live Charlotte WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -2332,6 +2360,8 @@ safety programs.
 - [Get live Jacksonville WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Jacksonville utility crews
@@ -2485,6 +2515,8 @@ safety programs.
 
 - [Get live Austin WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -2640,6 +2672,8 @@ safety programs.
 - [Get live Nashville WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for Nashville landscaping crews
@@ -2793,6 +2827,8 @@ safety programs.
 
 - [Get live Memphis WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 
@@ -2948,6 +2984,8 @@ safety programs.
 - [Get live New Orleans WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for New Orleans construction crews
@@ -3101,6 +3139,8 @@ safety programs.
 
 - [Get live Birmingham WBGT scores](https://goes.health/?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
 - [GOES platform](https://goes.health/platform?utm_source=llms_txt&utm_medium=agent&utm_campaign=heatready)
+
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
 
 GOES provides guidance. It is not a substitute for professional medical care.
 

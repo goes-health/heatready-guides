@@ -111,6 +111,8 @@ safety programs.
 - [Get live New Orleans WBGT scores](https://goes.health/?utm_source=agent_feed&utm_medium=agent&utm_campaign=heatready&utm_content=markdown)
 - [GOES platform](https://goes.health/platform?utm_source=agent_feed&utm_medium=agent&utm_campaign=heatready&utm_content=markdown)
 
+Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts. [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)·[Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp) (Claude custom connector)
+
 GOES provides guidance. It is not a substitute for professional medical care.
 
 ## Quick answers for New Orleans construction crews

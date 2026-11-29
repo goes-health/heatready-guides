@@ -15,6 +15,8 @@ What it owns (never hand-edit these regions):
   * <!-- layout:latest:start --> … <!-- layout:latest:end -->  (index.html) newest six guides.
   * <!-- layout:analytics:start --> … <!-- layout:analytics:end -->  (just before </head>) Cloudflare Web
     Analytics cookie-free beacon; token in data/analytics.json (cf_beacon_token). Empty token = no script.
+  * <!-- layout:assistants:start --> … <!-- layout:assistants:end -->  (inside every cta-band, after its
+    buttons) "Use GOES in ChatGPT" / "Add GOES to Claude" links. Inserted automatically if missing.
   * data-label="…" on trigger-table cells so tables stack into cards on phones.
 Card blurbs come from each guide's "summary" in data/guides.json (falls back to the page's meta
 description). Pages written with the old long header are migrated automatically.
@@ -30,6 +32,9 @@ DATA = os.path.join(ROOT, "data", "guides.json")
 GOES = "https://goes.health"
 PLATFORM = "https://goes.health/platform"
 LATEST_N = 6
+# AI assistant entry points: ChatGPT plugin directory listing; Claude custom-connector install link (not a directory listing)
+CHATGPT = "https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59"
+CLAUDE = "https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp"
 
 esc = lambda s: html.escape(s, quote=True)
 
@@ -143,6 +148,8 @@ def footer(root):
         <a href="{GOES}">goes.health</a>
         <a href="{PLATFORM}">GOES platform</a>
         <a href="https://skiready.goes.health/">SkiReady</a>
+        <a href="{esc(CHATGPT)}" rel="noopener" data-cta="chatgpt-footer">Use GOES in ChatGPT</a>
+        <a href="{esc(CLAUDE)}" rel="noopener" data-cta="claude-footer">Add GOES to Claude (connector)</a>
       </nav>
     </div>
   </footer>
@@ -245,11 +252,35 @@ def apply_analytics(src):
     return src.replace("</head>", f"  {block}\n</head>", 1)
 
 
+def assistants_block():
+    return ("<!-- layout:assistants:start -->"
+            f'<p class="ai-links"><span class="ai-intro">Ask ChatGPT or Claude for a crew heat plan built on HeatReady guides and live NWS alerts.</span> <span class="ai-item">'
+            f'<a href="{esc(CHATGPT)}" rel="noopener" data-cta="chatgpt-cta">Use GOES in ChatGPT</a>'
+            f'</span><span class="sep" aria-hidden="true">·</span><span class="ai-item">'
+            f'<a href="{esc(CLAUDE)}" rel="noopener" data-cta="claude-cta">Add GOES to Claude</a> '
+            f'<span class="ai-note">(Claude custom connector)</span></span></p>'
+            "<!-- layout:assistants:end -->")
+
+
+CTA_ACTIONS = re.compile(r'(<div class="cta-band"[^>]*>.*?<div class="actions">.*?</div>)', re.S)
+
+
+def apply_assistants(src):
+    pat = re.compile(r"<!-- layout:assistants:start -->.*?<!-- layout:assistants:end -->", re.S)
+    if pat.search(src):
+        return pat.sub(lambda m: assistants_block(), src, count=1)
+    m = CTA_ACTIONS.search(src)
+    if not m:
+        return src
+    return src[:m.end()] + "\n            " + assistants_block() + src[m.end():]
+
+
 def render(rel, src, shipped):
     root = "" if rel == "index.html" else "../"
     out = replace_region(src, "header", header(root, rel, shipped), LEGACY_HEADER)
     out = apply_analytics(out)
     out = replace_region(out, "footer", footer(root), LEGACY_FOOTER)
+    out = apply_assistants(out)
     if rel == "guides/index.html":
         out = replace_region(out, "directory", directory_block(shipped), LEGACY_DIRECTORY)
     if rel == "index.html":

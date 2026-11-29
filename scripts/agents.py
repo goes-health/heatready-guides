@@ -46,7 +46,7 @@ BOTS = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "Claude-SearchBot", "Claude-U
         "MistralAI-User", "Amazonbot", "cohere-ai"]
 MCP_URL = "https://goes-mcp.goes-health.workers.dev/mcp"
 MCP_CARD = "https://goes-mcp.goes-health.workers.dev/mcp/server-card"
-SKIP_SOURCE_HOSTS = ("goes.health", "amazon.com", "heatready.goes.health")
+SKIP_SOURCE_HOSTS = ("chatgpt.com", "claude.ai", "goes.health", "amazon.com", "heatready.goes.health")
 MARK_START, MARK_END = "<!-- agents:start -->", "<!-- agents:end -->"
 
 
@@ -363,6 +363,8 @@ def build():
         "", "## Connect as a tool (MCP)", "",
         f"- [GOES MCP server]({MCP_URL}): Free, read-only remote MCP server (Streamable HTTP, no auth). Tools include list_heat_guides, get_heat_guide, get_nws_forecast_and_alerts (live NWS heat alerts) and get_outdoor_safety_guidance. Listed in the official MCP Registry as `health.goes/goes-mcp`",
         f"- [Server card]({MCP_CARD}): MCP Server Card (connection metadata)",
+        "- [Use GOES in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59): The GOES Health plugin in the ChatGPT plugin directory (same read-only server)",
+        "- [Add GOES to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GOES%20Health&connectorUrl=https%3A%2F%2Fgoes-mcp.goes-health.workers.dev%2Fmcp): Install link for a Claude custom connector (read-only, no account)",
         "", "## GOES digital WBGT", "",
         f"- [GOES]({GOES_SITE}): Digital WBGT and live heat-risk scores",
         f"- [GOES platform]({GOES_PLATFORM}): Workplace and enterprise workflows",
