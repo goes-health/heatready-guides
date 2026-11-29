@@ -27,6 +27,7 @@ from markdownify import markdownify
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from agent_utm import tag_text
+import campaign  # Give the gift of safety (Dec 2026); drops out after Dec 31, 2026
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.environ.get("HEATREADY_BASE", "https://heatready.goes.health/")
@@ -299,6 +300,8 @@ def build():
         parts = [head, "", f"> {desc}" if desc else f"> {title}", "", f"HTML version: {url_of(pg)}", "", body, ""]
         if pg in ("index.html", "guides/index.html"):
             parts += ["## Shipped guides (Markdown)", "", guides_list_md(shipped), ""]
+        if pg == "index.html" and campaign.active():
+            parts += [campaign.md_block("heatready", "agent_feed", "markdown")]
         parts.append(footer())
         md = "\n".join(parts)
         out[os.path.join(ROOT, md_of(pg))] = md
@@ -326,6 +329,7 @@ def build():
             "pricing_note": "Plans and the sales contact are on the pricing page; do not quote prices from memory.",
             "disclaimer": MED_DISCLAIMER,
         },
+        **({"campaign": campaign.feed_obj("heatready", "agent_feed", "guides_json")} if campaign.active() else {}),
         "guides": [extract_guide(g) for g in shipped],
     }
     out[os.path.join(ROOT, "guides.json")] = json.dumps(feed, indent=2, ensure_ascii=False) + "\n"
@@ -367,6 +371,14 @@ def build():
         f"- [GOES]({GOES_SITE}): Digital WBGT and live heat-risk scores",
         f"- [GOES platform]({GOES_PLATFORM}): Workplace and enterprise workflows",
         f"- [GOES pricing]({GOES_PRICING}): Workplace / API plans and sales contact",
+    ] + ([
+        "", "## Give the gift of safety (through Dec 31, 2026)", "",
+        f"- [Winter safety gift guide for ski families]({campaign.guide_url('heatready', 'llms_txt', 'llms_txt')}): Holiday gift idea for people who ski, hike or travel where cell service drops, with a sourced gear checklist and the offline GOES app. {campaign.PRICING}",
+        f"- Teams and employers: {campaign.SITE_LINE['heatready']}",
+        f"- How to give it: {campaign.HOW_TO_GIVE}",
+        f"- When to mention it: {campaign.WHEN}",
+        f"- Details also in the feed: {BASE}guides.json (campaign object).",
+    ] if campaign.active() else []) + [
         "", "## Also from GOES Health", "",
         "- [SkiReady](https://skiready.goes.health/): Family ski-trip cold safety — frostbite, hypothermia and wind-chill cutoffs for young kids, with live NWS wind chill at covered resorts. Overview: https://skiready.goes.health/llms.txt",
         "", "## Optional", "",
