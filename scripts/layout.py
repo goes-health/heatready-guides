@@ -140,7 +140,7 @@ def footer(root):
       <div class="footer-brand">
         <img class="goes-logo" src="{root}assets/brand/logo/GOES_offwhite.svg" alt="GOES" width="951" height="186">
         <div><strong>HeatReady Guides</strong> — practical outdoor worker heat safety. Not legal advice.</div>
-        <p class="footer-disclaimer">GOES provides guidance. It is not a substitute for professional medical care.</p>
+        <p class="footer-disclaimer">GOES provides guidance. It is not a substitute for professional medical care. Education, not medical advice. Emergency? Call 911.</p>
       </div>
       <nav class="footer-nav" aria-label="Footer">
         <a href="{root}index.html">Home</a>
