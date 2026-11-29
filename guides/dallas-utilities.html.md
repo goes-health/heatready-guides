@@ -91,16 +91,16 @@ Check what your contracts require, and keep a written plan and training log with
 This is general awareness only, not legal advice and not a compliance guarantee. Verify current
 federal and Texas requirements with counsel or your safety lead.
 
-## Heat gear (partner links TBD)
+## Heat gear crews use
 
-Common items Dallas utility crews stage before summer. Search links are generic; swap in affiliate tags later, with no invented IDs or prices here.
+Common items Dallas utility crews stage before summer. Links open a general Amazon search, so you can compare options and pick what fits your crew's PPE rules.
 
-- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Partner link TBD — quick cool-downs between tasks.
-- Cooling vests for hard-hat work — [Amazon search](https://www.amazon.com/s?k=cooling+vest+work+construction) — Partner link TBD — check compatibility with FR and arc-rated layers first.
-- Hard hat cooling liners — [Amazon search](https://www.amazon.com/s?k=hard+hat+cooling+liner) — Partner link TBD — confirm they meet your site’s PPE rules.
-- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Partner link TBD — shade at right-of-way and substation sites.
-- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Partner link TBD — cool water on every truck.
-- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Partner link TBD — worksite readings beat the phone forecast alone.
+- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Quick cool-downs between tasks.
+- Cooling vests for hard-hat work — [Amazon search](https://www.amazon.com/s?k=cooling+vest+work+construction) — Check compatibility with FR and arc-rated layers first.
+- Hard hat cooling liners — [Amazon search](https://www.amazon.com/s?k=hard+hat+cooling+liner) — Confirm they meet your site’s PPE rules.
+- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Shade at right-of-way and substation sites.
+- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Cool water on every truck.
+- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Worksite readings beat the phone forecast alone.
 
 Powered by GOES digital WBGT
 

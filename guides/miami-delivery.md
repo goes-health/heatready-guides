@@ -89,16 +89,16 @@ plan and training log.
 This is general awareness only, not legal advice and not a compliance guarantee. Verify current
 federal and Florida requirements with counsel or your safety lead.
 
-## Heat gear (partner links TBD)
+## Heat gear crews use
 
-Common items Miami delivery drivers carry. Search links are generic; swap in affiliate tags later, with no invented IDs or prices here.
+Common items Miami delivery drivers carry. Links open a general Amazon search, so you can compare options and pick what fits your crew's PPE rules.
 
-- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Partner link TBD — quick cool-downs between drops.
-- Insulated water bottles — [Amazon search](https://www.amazon.com/s?k=insulated+water+bottle+32+oz) — Partner link TBD — cold water within reach in the cab.
-- Electrolyte drink mixes — [Amazon search](https://www.amazon.com/s?k=electrolyte+drink+mix+packets) — Partner link TBD — for long, sweaty routes; follow label directions.
-- Windshield sun shades — [Amazon search](https://www.amazon.com/s?k=windshield+sun+shade+car) — Partner link TBD — reduce cab heat while parked at stops.
-- Cooling vests / seat cushions — [Amazon search](https://www.amazon.com/s?k=cooling+vest+seat+cushion+driver) — Partner link TBD — for drivers without strong A/C.
-- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Partner link TBD — depot readings beat the phone forecast alone.
+- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Quick cool-downs between drops.
+- Insulated water bottles — [Amazon search](https://www.amazon.com/s?k=insulated+water+bottle+32+oz) — Cold water within reach in the cab.
+- Electrolyte drink mixes — [Amazon search](https://www.amazon.com/s?k=electrolyte+drink+mix+packets) — For long, sweaty routes; follow label directions.
+- Windshield sun shades — [Amazon search](https://www.amazon.com/s?k=windshield+sun+shade+car) — Reduce cab heat while parked at stops.
+- Cooling vests / seat cushions — [Amazon search](https://www.amazon.com/s?k=cooling+vest+seat+cushion+driver) — For drivers without strong A/C.
+- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Depot readings beat the phone forecast alone.
 
 Powered by GOES digital WBGT
 

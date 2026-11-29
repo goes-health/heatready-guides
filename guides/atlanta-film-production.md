@@ -84,16 +84,16 @@ and subcontracted crews. Clarify in writing who provides water, shade, and train
 This is general awareness only, not legal advice and not a compliance guarantee. Verify current
 federal and Georgia requirements with counsel or your safety lead.
 
-## Heat gear (partner links TBD)
+## Heat gear crews use
 
-Common items Atlanta film and event crews use. Search links are generic; swap in affiliate tags later, with no invented IDs or prices here.
+Common items Atlanta film and event crews use. Links open a general Amazon search, so you can compare options and pick what fits your crew's PPE rules.
 
-- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Partner link TBD — quick cool-downs between takes.
-- Insulated water bottles — [Amazon search](https://www.amazon.com/s?k=insulated+water+bottle+32+oz) — Partner link TBD — cold water within reach at base camp.
-- Electrolyte drink mixes — [Amazon search](https://www.amazon.com/s?k=electrolyte+drink+mix+packets) — Partner link TBD — for long, sweaty days; follow label directions.
-- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Partner link TBD — portable shade at base camp and video village.
-- Cooling vests — [Amazon search](https://www.amazon.com/s?k=cooling+vest+outdoor+work) — Partner link TBD — for crew with long exposed shifts.
-- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Partner link TBD — depot readings beat the phone forecast alone.
+- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Quick cool-downs between takes.
+- Insulated water bottles — [Amazon search](https://www.amazon.com/s?k=insulated+water+bottle+32+oz) — Cold water within reach at base camp.
+- Electrolyte drink mixes — [Amazon search](https://www.amazon.com/s?k=electrolyte+drink+mix+packets) — For long, sweaty days; follow label directions.
+- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Portable shade at base camp and video village.
+- Cooling vests — [Amazon search](https://www.amazon.com/s?k=cooling+vest+outdoor+work) — For crew with long exposed shifts.
+- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Depot readings beat the phone forecast alone.
 
 Powered by GOES digital WBGT
 

@@ -87,16 +87,16 @@ on site and log what you actually did each hot, humid day.
 This is general awareness only — not legal advice and not a compliance guarantee. Verify current
 City of Houston, Harris County, and federal OSHA requirements for your jobs.
 
-## Heat gear (partner links TBD)
+## Heat gear crews use
 
-Common items Houston roofing crews stage before summer. Search links are generic; swap in affiliate tags later — no invented IDs or prices here.
+Common items Houston roofing crews stage before summer. Links open a general Amazon search, so you can compare options and pick what fits your crew's PPE rules.
 
-- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Partner link TBD — lightweight cool-downs between ridge and eave runs.
-- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Partner link TBD — stage at ground staging; weight for Gulf Coast wind.
-- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Partner link TBD — keep water cool at staging and reachable from the ladder.
-- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Partner link TBD — worksite / deck readings beat the phone forecast alone.
-- Electrolyte packets (sugar-conscious options) — [Amazon search](https://www.amazon.com/s?k=electrolyte+packets+for+athletes) — Partner link TBD — water first; electrolytes for long humid shifts.
-- Cooling vests / sun sleeves (roof-safe) — [Amazon search](https://www.amazon.com/s?k=cooling+vest+construction+workers) — Partner link TBD — check fit under harness / hard hat; avoid trip hazards on the deck.
+- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Lightweight cool-downs between ridge and eave runs.
+- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Stage at ground staging; weight for Gulf Coast wind.
+- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Keep water cool at staging and reachable from the ladder.
+- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Worksite / deck readings beat the phone forecast alone.
+- Electrolyte packets (sugar-conscious options) — [Amazon search](https://www.amazon.com/s?k=electrolyte+packets+for+athletes) — Water first; electrolytes for long humid shifts.
+- Cooling vests / sun sleeves (roof-safe) — [Amazon search](https://www.amazon.com/s?k=cooling+vest+construction+workers) — Check fit under harness / hard hat; avoid trip hazards on the deck.
 
 Powered by GOES digital WBGT
 

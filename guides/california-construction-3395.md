@@ -76,16 +76,16 @@ provisions before you rely on this page.
 
 General awareness only: not legal advice and not a compliance guarantee. Verify current Cal/OSHA requirements for your jobs.
 
-## Heat gear (partner links TBD)
+## Heat gear crews use
 
-Common items California construction crews stage for heat season. Search links are generic; swap in affiliate tags later — no invented IDs or prices here.
+Common items California construction crews stage for heat season. Links open a general Amazon search, so you can compare options and pick what fits your crew's PPE rules.
 
-- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Partner link TBD — lightweight cool-downs between property stops.
-- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Partner link TBD — weight the legs on open slabs and graded lots; reset as the work moves.
-- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Partner link TBD — keep water cool in every truck and at the workface.
-- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Partner link TBD — worksite readings beat the phone forecast alone.
-- Electrolyte packets (sugar-conscious options) — [Amazon search](https://www.amazon.com/s?k=electrolyte+packets+for+athletes) — Partner link TBD — water first; electrolytes for long hot shifts.
-- Sun sleeves / wide-brim hats — [Amazon search](https://www.amazon.com/s?k=cooling+sun+sleeves+wide+brim+hat+outdoor+work) — Partner link TBD — sun protection without trapping extra heat when you can choose lighter options.
+- Cooling towels / neck wraps — [Amazon search](https://www.amazon.com/s?k=cooling+towel+neck+wrap) — Lightweight cool-downs between property stops.
+- Pop-up shade canopies — [Amazon search](https://www.amazon.com/s?k=pop+up+shade+canopy+10x10) — Weight the legs on open slabs and graded lots; reset as the work moves.
+- Insulated water coolers / jugs — [Amazon search](https://www.amazon.com/s?k=insulated+water+cooler+jug+construction) — Keep water cool in every truck and at the workface.
+- WBGT / heat-index meters — [Amazon search](https://www.amazon.com/s?k=WBGT+heat+stress+meter) — Worksite readings beat the phone forecast alone.
+- Electrolyte packets (sugar-conscious options) — [Amazon search](https://www.amazon.com/s?k=electrolyte+packets+for+athletes) — Water first; electrolytes for long hot shifts.
+- Sun sleeves / wide-brim hats — [Amazon search](https://www.amazon.com/s?k=cooling+sun+sleeves+wide+brim+hat+outdoor+work) — Sun protection without trapping extra heat when you can choose lighter options.
 
 Powered by GOES digital WBGT
 
